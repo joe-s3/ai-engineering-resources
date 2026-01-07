@@ -1,5 +1,6 @@
 # AI Engineering Transition Path
 Research papers for software engineers to transition to AI Engineering
+(HuggingFace, Google Research, Meta Research, OpenAI, Deepseek)
 
 ## Tokenization
 
